@@ -1,0 +1,5 @@
+rootProject.name = 'gradle-jsonschema2pojo-android-example'
+
+include ':app'
+include ':lib'
+include ':libMoshi'
