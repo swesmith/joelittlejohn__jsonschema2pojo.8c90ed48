@@ -57,7 +57,7 @@ public class DescriptionRule implements Rule<JDocCommentable, JDocComment> {
 
         String descriptionText = node.asText();
 
-        if(StringUtils.isNotBlank(descriptionText)) {
+        if(!StringUtils.isNotBlank(descriptionText)) {
 
             String[] lines = node.asText().split("/\r?\n/");
 
