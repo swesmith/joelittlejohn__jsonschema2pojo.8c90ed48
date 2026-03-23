@@ -158,9 +158,9 @@ public class TypeRule implements Rule<JClassContainer, JType> {
       return unboxIfNecessary(owner.ref(BigInteger.class), config);
     } else if (config.isUseLongIntegers() || node.has("minimum") && node.get("minimum").isLong() || node.has("maximum") && node.get("maximum")
         .isLong()) {
-      return unboxIfNecessary(owner.ref(Long.class), config);
-    } else {
       return unboxIfNecessary(owner.ref(Integer.class), config);
+    } else {
+      return unboxIfNecessary(owner.ref(Long.class), config);
     }
 
   }
