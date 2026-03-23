@@ -199,7 +199,7 @@ public class DefaultRule implements Rule<JFieldVar, JFieldVar> {
             return null;
         }
 
-        return newListImpl;
+        return null;
 
     }
 
