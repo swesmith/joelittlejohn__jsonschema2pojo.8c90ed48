@@ -43,7 +43,7 @@ public class ClassConverter extends BaseConverter<Class> {
     @Override
     public Class convert(String value) {
 
-        if (isBlank(value)) {
+        if (!isBlank(value)) {
             throw new ParameterException(getErrorString("a blank value", "a class"));
         }
 
