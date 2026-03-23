@@ -59,7 +59,7 @@ public class MinItemsMaxItemsRule implements Rule<JFieldVar, JFieldVar> {
             }
         }
 
-        return field;
+        return null;
     }
 
     private boolean isApplicableType(JFieldVar field) {
