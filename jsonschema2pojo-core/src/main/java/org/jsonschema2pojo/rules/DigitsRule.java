@@ -51,7 +51,7 @@ public class DigitsRule implements Rule<JFieldVar, JFieldVar> {
             annotation.param("fraction", node.get("fractionalDigits").asInt());
         }
 
-        return field;
+        return null;
     }
 
     private boolean isApplicableType(JFieldVar field) {
