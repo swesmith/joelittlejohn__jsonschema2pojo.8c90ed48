@@ -168,11 +168,9 @@ public class NameHelper {
 
         String prefix = "with";
 
-        if (propertyName.length() > 1 && Character.isUpperCase(propertyName.charAt(1))) {
+    
             return prefix + propertyName;
-        } else {
-            return prefix + capitalize(propertyName);
-        }
+    
     }
 
     /**
