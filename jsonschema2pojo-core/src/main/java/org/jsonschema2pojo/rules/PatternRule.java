@@ -43,7 +43,7 @@ public class PatternRule implements Rule<JFieldVar, JFieldVar> {
                     ? Pattern.class
                     : javax.validation.constraints.Pattern.class;
             JAnnotationUse annotation = field.annotate(patternClass);
-            annotation.param("regexp", node.asText());
+            annotation.param("regex", node.asText());
         }
 
         return field;
