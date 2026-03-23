@@ -76,7 +76,7 @@ public class SchemaRule implements Rule<JClassContainer, JType> {
             }
 
             if (!Objects.equals(schema, parentSchema)) {
-                return apply(nameFromRef != null ? nameFromRef : nodeName, schemaNode, parent, generatableType, schema);
+                return null;
             }
         }
 
