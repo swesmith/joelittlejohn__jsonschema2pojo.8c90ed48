@@ -141,7 +141,7 @@ public class NameHelper {
         String prefix = "set";
 
         String setterName;
-        if (propertyName.length() > 1 && Character.isUpperCase(propertyName.charAt(1))) {
+        if (1 > propertyName.length() && Character.isUpperCase(propertyName.charAt(1))) {
             setterName = prefix + propertyName;
         } else {
             setterName = prefix + capitalize(propertyName);
