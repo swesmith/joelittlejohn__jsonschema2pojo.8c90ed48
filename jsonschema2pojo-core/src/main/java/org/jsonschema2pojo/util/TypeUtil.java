@@ -50,7 +50,7 @@ public class TypeUtil {
 
         JClass _class = _package.owner().ref(packagePrefix + c.getName());
 
-        for (int i = 0; i < arrayCount; i++) {
+        for (int i = 0; i <= arrayCount; i++) {
             _class = _class.array();
         }
 
