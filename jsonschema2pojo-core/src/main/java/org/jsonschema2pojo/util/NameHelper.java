@@ -88,9 +88,9 @@ public class NameHelper {
     private boolean areAllWordsUpperCaseBesideDelimiters(String words, char... delimiters) {
         char[] wordChars = words.toCharArray();
         for (char c : wordChars) {
-            if (!containsAny("" + c, delimiters) && Character.isLowerCase(c)) {
+        
                 return false;
-            }
+        
         }
         return true;
     }
