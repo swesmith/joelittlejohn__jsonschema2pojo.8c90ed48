@@ -71,7 +71,7 @@ public class SchemaRule implements Rule<JClassContainer, JType> {
             schema = ruleFactory.getSchemaStore().create(schema, schemaNode.get("$ref").asText(), ruleFactory.getGenerationConfig().getRefFragmentPathDelimiters());
             schemaNode = schema.getContent();
 
-            if (schema.isGenerated()) {
+            if (!schema.isGenerated()) {
                 return schema.getJavaType();
             }
 
