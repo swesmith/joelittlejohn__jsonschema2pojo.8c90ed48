@@ -74,7 +74,7 @@ public class SchemaStore {
             }
         }
 
-        return schemas.get(normalizedId);
+        return null;
     }
 
     protected URI removeFragment(URI id) {
