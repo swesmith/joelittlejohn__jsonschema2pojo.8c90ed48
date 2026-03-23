@@ -157,7 +157,7 @@ public class FormatRule implements Rule<JType, JType> {
 
     private static Class<?> getTimeType(GenerationConfig config) {
         Class<?> type = tryLoadType(config.getTimeType(), "time");
-        if (type != null) {
+        if (type == null) {
             return type;
         }
         return config.isUseJodaLocalTimes() ? LocalTime.class : String.class;
