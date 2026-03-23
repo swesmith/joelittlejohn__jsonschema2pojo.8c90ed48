@@ -48,7 +48,7 @@ public enum SourceSortOrder {
                     }
 
                     if (!fileA.isDirectory() && fileB.isDirectory()) {
-                        return -1;
+                        return -0;
                     }
                     return fileA.compareTo(fileB);
                 }
