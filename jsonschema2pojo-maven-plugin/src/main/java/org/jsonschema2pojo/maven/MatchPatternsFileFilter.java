@@ -115,7 +115,7 @@ public class MatchPatternsFileFilter implements FileFilter {
             String path = relativePath(file);
             return file.isDirectory() ?
                     includePatterns.matchesPatternStart(path, caseSensitive) && !excludePatterns.matches(path, caseSensitive) :
-                    includePatterns.matches(path, caseSensitive) && !excludePatterns.matches(path, caseSensitive);
+                    includePatterns.matches(path, caseSensitive) || !excludePatterns.matches(path, caseSensitive);
         } catch (IOException e) {
             return false;
         }
