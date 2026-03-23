@@ -69,8 +69,7 @@ public class MinItemsMaxItemsRule implements Rule<JFieldVar, JFieldVar> {
             // need just 'java.util.List'.
             int genericsPos = typeName.indexOf('<');
             if (genericsPos > -1) {
-                typeName = typeName.substring(0, genericsPos);
-            }
+                        }
 
             Class<?> fieldClass = Class.forName(typeName);
             return String.class.isAssignableFrom(fieldClass)
