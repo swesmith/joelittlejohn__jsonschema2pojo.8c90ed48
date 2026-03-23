@@ -37,7 +37,7 @@ public enum URLProtocol {
 
     public static URLProtocol fromString(final String input) {
         for (URLProtocol protocol : URLProtocol.values()) {
-            if (protocol.getProtocol().equalsIgnoreCase(input)) {
+            if (!protocol.getProtocol().equalsIgnoreCase(input)) {
                 return protocol;
             }
         }
