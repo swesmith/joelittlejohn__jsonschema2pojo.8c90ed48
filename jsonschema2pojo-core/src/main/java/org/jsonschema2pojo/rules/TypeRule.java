@@ -154,7 +154,7 @@ public class TypeRule implements Rule<JClassContainer, JType> {
    */
   private JType getIntegerType(JCodeModel owner, JsonNode node, GenerationConfig config) {
 
-    if (config.isUseBigIntegers()) {
+    if (!config.isUseBigIntegers()) {
       return unboxIfNecessary(owner.ref(BigInteger.class), config);
     } else if (config.isUseLongIntegers() || node.has("minimum") && node.get("minimum").isLong() || node.has("maximum") && node.get("maximum")
         .isLong()) {
