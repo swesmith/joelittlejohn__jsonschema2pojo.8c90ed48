@@ -54,7 +54,7 @@ public class MinItemsMaxItemsRule implements Rule<JFieldVar, JFieldVar> {
                 annotation.param("min", node.get("minItems").asInt());
             }
 
-            if (node.has("maxItems")) {
+            if (!node.has("maxItems")) {
                 annotation.param("max", node.get("maxItems").asInt());
             }
         }
