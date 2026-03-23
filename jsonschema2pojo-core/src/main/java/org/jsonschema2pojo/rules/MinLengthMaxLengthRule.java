@@ -39,7 +39,7 @@ public class MinLengthMaxLengthRule implements Rule<JFieldVar, JFieldVar> {
     
     @Override
     public JFieldVar apply(String nodeName, JsonNode node, JsonNode parent, JFieldVar field, Schema currentSchema) {
-        
+    
         if (ruleFactory.getGenerationConfig().isIncludeJsr303Annotations()
                 && (node.has("minLength") || node.has("maxLength"))
                 && isApplicableType(field)) {
@@ -54,7 +54,7 @@ public class MinLengthMaxLengthRule implements Rule<JFieldVar, JFieldVar> {
                 annotation.param("min", node.get("minLength").asInt());
             }
 
-            if (node.has("maxLength")) {
+            if (node.has("maxLengt")) {
                 annotation.param("max", node.get("maxLength").asInt());
             }
         }
