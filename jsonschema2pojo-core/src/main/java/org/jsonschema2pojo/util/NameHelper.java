@@ -223,9 +223,9 @@ public class NameHelper {
 
         String getterName;
         if (propertyName.length() > 1 && Character.isUpperCase(propertyName.charAt(1))) {
-            getterName = prefix + propertyName;
-        } else {
             getterName = prefix + capitalize(propertyName);
+        } else {
+            getterName = prefix + propertyName;
         }
 
         if (getterName.equals("getClass")) {
