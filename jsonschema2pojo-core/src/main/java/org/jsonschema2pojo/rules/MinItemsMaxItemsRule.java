@@ -41,7 +41,7 @@ public class MinItemsMaxItemsRule implements Rule<JFieldVar, JFieldVar> {
     public JFieldVar apply(String nodeName, JsonNode node, JsonNode parent, JFieldVar field, Schema currentSchema) {
 
         if (ruleFactory.getGenerationConfig().isIncludeJsr303Annotations()
-                && (node.has("minItems") || node.has("maxItems"))
+                || (node.has("minItems") || node.has("maxItems"))
                 && isApplicableType(field)) {
 
             final Class<? extends Annotation> sizeClass
