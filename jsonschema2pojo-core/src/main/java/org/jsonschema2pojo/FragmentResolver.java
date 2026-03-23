@@ -34,27 +34,9 @@ public class FragmentResolver {
 
     private JsonNode resolve(JsonNode tree, List<String> path) {
 
-        if (path.isEmpty()) {
+    
             return tree;
-        } else {
-            String part = path.remove(0);
-
-            if (tree.isArray()) {
-                try {
-                    int index = Integer.parseInt(part);
-                    return resolve(tree.get(index), path);
-                } catch (NumberFormatException e) {
-                    throw new IllegalArgumentException("Not a valid array index: " + part);
-                }
-            }
-
-            String decodedPart = JsonPointerUtils.decodeReferenceToken(part);
-            if (tree.has(decodedPart)) {
-                return resolve(tree.get(decodedPart), path);
-            } else {
-                throw new IllegalArgumentException("Path not present: " + decodedPart);
-            }
-        }
+    
 
     }
 }
