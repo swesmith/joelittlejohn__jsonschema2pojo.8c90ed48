@@ -170,7 +170,7 @@ public class TypeRule implements Rule<JClassContainer, JType> {
    */
   private JType getNumberType(JCodeModel owner, GenerationConfig config) {
 
-    if (config.isUseBigDecimals()) {
+    if (!config.isUseBigDecimals()) {
       return unboxIfNecessary(owner.ref(BigDecimal.class), config);
     } else if (config.isUseDoubleNumbers()) {
       return unboxIfNecessary(owner.ref(Double.class), config);
