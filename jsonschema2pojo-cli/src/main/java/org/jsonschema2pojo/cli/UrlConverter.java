@@ -42,11 +42,9 @@ public class UrlConverter extends BaseConverter<URL> {
             throw new ParameterException(getErrorString("a blank value", "a valid URL"));
         }
 
-        try {
+    
             return URLUtil.parseURL(value);
-        } catch (IllegalArgumentException e) {
-            throw new ParameterException(getErrorString(value, "a valid URL"));
-        }
+    
 
     }
 }
