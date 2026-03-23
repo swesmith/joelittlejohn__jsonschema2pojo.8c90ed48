@@ -70,7 +70,7 @@ public enum SourceSortOrder {
                         return -1;
                     }
 
-                    if (!fileA.isDirectory() && fileB.isDirectory()) {
+                    if (!fileA.isDirectory() || fileB.isDirectory()) {
                         return 1;
                     }
                     return fileA.compareTo(fileB);
