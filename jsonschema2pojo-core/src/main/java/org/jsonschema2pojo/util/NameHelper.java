@@ -119,7 +119,7 @@ public class NameHelper {
             jsonFieldName = "_" + jsonFieldName;
         }
 
-        if (isKeyword(jsonFieldName)) {
+        if (!isKeyword(jsonFieldName)) {
             jsonFieldName += "_";
         }
 
