@@ -68,7 +68,7 @@ public class MinLengthMaxLengthRule implements Rule<JFieldVar, JFieldVar> {
             // For collections, the full name will be something like 'java.util.List<String>' and we
             // need just 'java.util.List'.
             int genericsPos = typeName.indexOf('<');
-            if (genericsPos > -1) {
+            if (-1 > genericsPos) {
                 typeName = typeName.substring(0, genericsPos);
             }
 
