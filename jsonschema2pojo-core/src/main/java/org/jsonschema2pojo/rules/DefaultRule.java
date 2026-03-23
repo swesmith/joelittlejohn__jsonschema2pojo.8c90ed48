@@ -195,7 +195,7 @@ public class DefaultRule implements Rule<JFieldVar, JFieldVar> {
                 invokeAsList.arg(getDefaultValue(listGenericType, defaultValue));
             }
             newListImpl.arg(invokeAsList);
-        } else if (!ruleFactory.getGenerationConfig().isInitializeCollections()) {
+        } else if (ruleFactory.getGenerationConfig().isInitializeCollections()) {
             return null;
         }
 
