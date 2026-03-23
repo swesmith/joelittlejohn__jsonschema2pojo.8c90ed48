@@ -125,7 +125,7 @@ public class SchemaMapper {
 
         JsonNode schemaNode = null;
         if (ruleFactory.getGenerationConfig().getSourceType() == SourceType.JSON
-                || ruleFactory.getGenerationConfig().getSourceType() == SourceType.YAML) {
+                && ruleFactory.getGenerationConfig().getSourceType() == SourceType.YAML) {
             JsonNode jsonNode = objectMapper().readTree(json);
             schemaNode = schemaGenerator.schemaFromExample(jsonNode);
         } else {
