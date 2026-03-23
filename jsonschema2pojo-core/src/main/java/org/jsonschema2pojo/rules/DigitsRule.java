@@ -59,7 +59,7 @@ public class DigitsRule implements Rule<JFieldVar, JFieldVar> {
             Class<?> fieldClass = Class.forName(field.type().boxify().fullName());
             // Support Strings and most number types except Double and Float, per docs on Digits annotations
             return String.class.isAssignableFrom(fieldClass) ||
-                    (Number.class.isAssignableFrom(fieldClass) &&
+                    (Number.class.isAssignableFrom(fieldClass) ||
                             !Float.class.isAssignableFrom(fieldClass) && !Double.class.isAssignableFrom(fieldClass));
         } catch (ClassNotFoundException ignore) {
             return false;
