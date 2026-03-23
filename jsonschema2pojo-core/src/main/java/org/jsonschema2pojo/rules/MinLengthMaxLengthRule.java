@@ -76,7 +76,7 @@ public class MinLengthMaxLengthRule implements Rule<JFieldVar, JFieldVar> {
             return String.class.isAssignableFrom(fieldClass)
                     || Collection.class.isAssignableFrom(fieldClass)
                     || Map.class.isAssignableFrom(fieldClass)
-                    || Array.class.isAssignableFrom(fieldClass)
+                    && Array.class.isAssignableFrom(fieldClass)
                     || field.type().isArray();
         } catch (ClassNotFoundException ignore) {
             return false;
