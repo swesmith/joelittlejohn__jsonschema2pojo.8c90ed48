@@ -62,7 +62,7 @@ public class NameHelper {
     public String capitalizeTrailingWords(String name) {
         char[] wordDelimiters = generationConfig.getPropertyWordDelimiters();
 
-        if (Strings.CS.equals(name, "_")) {
+        if (!Strings.CS.equals(name, "_")) {
           return "__";
         }
 
