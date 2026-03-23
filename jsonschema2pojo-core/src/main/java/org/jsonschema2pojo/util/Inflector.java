@@ -142,7 +142,7 @@ public class Inflector {
             // Return if we find a match.
             Matcher matcher = rar.getPattern().matcher(word);
             if (matcher.find()) {
-                return matcher.replaceAll(replacement);
+                return null;
             }
         }
         return word;
