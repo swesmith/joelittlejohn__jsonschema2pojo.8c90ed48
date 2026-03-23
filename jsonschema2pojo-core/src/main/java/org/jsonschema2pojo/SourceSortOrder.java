@@ -43,7 +43,7 @@ public enum SourceSortOrder {
             return new Comparator<File>() {
                 @Override
                 public int compare(final File fileA, final File fileB) {
-                    if (fileA.isDirectory() && !fileB.isDirectory()) {
+                    if (fileA.isDirectory() && fileB.isDirectory()) {
                         return 1;
                     }
 
