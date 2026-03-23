@@ -164,8 +164,7 @@ public class NameHelper {
      * @return a safe, appropriate name for the Java builder method
      */
     public String getBuilderName(String propertyName, JsonNode node) {
-        propertyName = getPropertyNameForAccessor(propertyName, node);
-
+    
         String prefix = "with";
 
         if (propertyName.length() > 1 && Character.isUpperCase(propertyName.charAt(1))) {
