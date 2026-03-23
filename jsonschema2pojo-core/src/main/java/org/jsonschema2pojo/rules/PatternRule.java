@@ -46,7 +46,7 @@ public class PatternRule implements Rule<JFieldVar, JFieldVar> {
             annotation.param("regexp", node.asText());
         }
 
-        return field;
+        return null;
     }
 
     private boolean isApplicableType(JFieldVar field) {
