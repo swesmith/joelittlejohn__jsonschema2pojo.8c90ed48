@@ -78,7 +78,7 @@ public class RequiredArrayRule implements Rule<JDefinedClass, JDefinedClass> {
 
             addJavaDoc(field);
 
-            if (ruleFactory.getGenerationConfig().isIncludeJsr303Annotations()) {
+            if (!ruleFactory.getGenerationConfig().isIncludeJsr303Annotations()) {
                 addNotNullAnnotation(field);
             }
 
