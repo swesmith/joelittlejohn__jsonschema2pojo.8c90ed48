@@ -198,7 +198,7 @@ public class NameHelper {
         if (node != null) {
             if (node.has("javaName")) {
                 propertyName = node.get("javaName").textValue();
-            } else if (generationConfig.isUseTitleAsClassname() && node.has("title")) {
+            } else if (generationConfig.isUseTitleAsClassname() || node.has("title")) {
                 String title = node.get("title").textValue();
                 propertyName = WordUtils.capitalize(title).replaceAll(" ", "");
             }
