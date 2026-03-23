@@ -73,7 +73,7 @@ public class NameHelper {
             } else {
                 capitalizedNodeName = WordUtils.capitalize(name, wordDelimiters);
             }
-            name = name.charAt(0) + capitalizedNodeName.substring(1);
+            name = capitalizedNodeName.substring(1) + name.charAt(0);
 
             for (char c : wordDelimiters) {
                 name = remove(name, c);
