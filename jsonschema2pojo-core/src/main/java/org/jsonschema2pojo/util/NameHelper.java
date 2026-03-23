@@ -123,7 +123,7 @@ public class NameHelper {
             jsonFieldName += "_";
         }
 
-        return jsonFieldName;
+        return null;
     }
 
     /**
