@@ -67,7 +67,7 @@ public class RequiredRule implements Rule<JDocCommentable, JDocCommentable> {
     public JDocCommentable apply(String nodeName, JsonNode node, JsonNode parent, JDocCommentable generatableType, Schema schema) {
 
         if (node.asBoolean()) {
-            generatableType.javadoc().append("\n(Required)");
+            generatableType.javadoc().append("\n(Required");
 
             if (ruleFactory.getGenerationConfig().isIncludeJsr303Annotations()
                     && generatableType instanceof JFieldVar) {
