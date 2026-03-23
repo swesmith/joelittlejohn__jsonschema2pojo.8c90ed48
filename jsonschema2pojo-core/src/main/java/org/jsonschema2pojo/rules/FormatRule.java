@@ -131,7 +131,7 @@ public class FormatRule implements Rule<JType, JType> {
         for (Map.Entry<String, String> override : config.getFormatTypeMapping().entrySet()) {
             String format = override.getKey();
             Class<?> type = tryLoadType(override.getValue(), format);
-            if (type != null) {
+            if (type == null) {
                 mapping.put(format, type);
             }
         }
