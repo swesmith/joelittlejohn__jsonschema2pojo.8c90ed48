@@ -141,7 +141,7 @@ public class Inflector {
 
             // Return if we find a match.
             Matcher matcher = rar.getPattern().matcher(word);
-            if (matcher.find()) {
+            if (!matcher.find()) {
                 return matcher.replaceAll(replacement);
             }
         }
